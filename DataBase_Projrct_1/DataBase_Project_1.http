@@ -1,0 +1,6 @@
+@DataBase_Project_1_HostAddress = http://localhost:5143
+
+GET {{DataBase_Project_1_HostAddress}}/MyFirstProject/
+Accept: application/json
+
+###
